@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Book Reader</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">📚 Retro Book Reader</h1>
+            <p class="subtitle">Carga un archivo .txt y disfruta de la lectura con efecto máquina de escribir</p>
+        </header>
+
+        <main>
+            <!-- Sección de carga de archivo -->
+            <section class="upload-section" id="uploadSection">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <div class="upload-icon">📁</div>
+                        <h3>Selecciona un archivo .txt</h3>
+                        <p>Arrastra y suelta tu archivo aquí o haz clic para seleccionar</p>
+                        <input type="file" id="fileInput" accept=".txt" hidden>
+                        <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+                            Seleccionar Archivo
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de lectura -->
+            <section class="reader-section" id="readerSection" style="display: none;">
+                <div class="reader-container">
+                    <div class="reader-header">
+                        <h2 id="fileName">Nombre del archivo</h2>
+                        <div class="progress-info">
+                            <span id="pageInfo">Página 1 de 1</span>
+                            <span id="progressBar">████████████████████ 100%</span>
+                        </div>
+                    </div>
+
+                    <div class="text-display" id="textDisplay">
+                        <div class="cursor">|</div>
+                    </div>
+
+                    <div class="controls">
+                        <button class="control-btn" id="prevBtn" disabled>
+                            ← Anterior
+                        </button>
+                        <button class="control-btn" id="nextBtn">
+                            Siguiente →
+                        </button>
+                        <button class="control-btn" id="restartBtn">
+                            🔄 Reiniciar
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Retro Book Reader v1.0 - Hecho con ❤️ para amantes de la lectura</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
